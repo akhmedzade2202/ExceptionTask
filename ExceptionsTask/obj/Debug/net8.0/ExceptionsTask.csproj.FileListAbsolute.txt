@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\obj\Debug\net8.0\ExceptionsTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\obj\Debug\net8.0\ExceptionsTask.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\obj\Debug\net8.0\ExceptionsTask.AssemblyInfo.cs
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\obj\Debug\net8.0\ExceptionsTask.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\obj\Debug\net8.0\ExceptionsTask.sourcelink.json
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\bin\Debug\net8.0\ExceptionsTask.exe
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\bin\Debug\net8.0\ExceptionsTask.deps.json
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\bin\Debug\net8.0\ExceptionsTask.runtimeconfig.json
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\bin\Debug\net8.0\ExceptionsTask.dll
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\bin\Debug\net8.0\ExceptionsTask.pdb
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\obj\Debug\net8.0\ExceptionsTask.dll
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\obj\Debug\net8.0\refint\ExceptionsTask.dll
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\obj\Debug\net8.0\ExceptionsTask.pdb
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\obj\Debug\net8.0\ExceptionsTask.genruntimeconfig.cache
+C:\Users\User\Desktop\Algoritm\ExceptionsTask\ExceptionsTask\obj\Debug\net8.0\ref\ExceptionsTask.dll
